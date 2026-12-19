@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f5f9ef">
+<title>MEDIC | Your Family Healthcare</title>
+<style>
+:root{--green:#65b83f;--dark:#183321;--mint:#eaf5e5;--bg:#f7f9f4;--white:#fff;--muted:#879187}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--dark);font-family:Arial,sans-serif;padding-bottom:90px}
+button,input{font:inherit}
+button{cursor:pointer}
+header{padding:22px 20px 12px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:27px;font-weight:900;letter-spacing:2px;color:var(--green)}
+.tag{font-size:11px;color:var(--muted);margin-top:3px}
+.avatar{width:42px;height:42px;border-radius:50%;background:var(--mint);display:grid;place-items:center;font-size:21px}
+main{max-width:600px;margin:auto;padding:0 17px}
+.greeting{margin:15px 3px 20px}
+.greeting small{color:var(--muted)}
+h1{font-size:26px;margin:7px 0;font-weight:800}
+h1 span{color:var(--green)}
+.search{background:white;padding:15px;border-radius:17px;display:flex;gap:10px;box-shadow:0 5px 20px #243a1510;margin-bottom:20px}
+.search input{border:0;outline:0;width:100%;background:transparent}
+.hero{background:linear-gradient(125deg,#e2f3d9,#f0eafa);padding:23px;border-radius:23px;margin-bottom:24px;position:relative;overflow:hidden}
+.hero h2{font-size:24px;margin:0 0 8px}
+.hero p{font-size:13px;line-height:1.6;color:#526052;max-width:260px}
+.primary{border:0;background:#183321;color:white;padding:12px 20px;border-radius:30px;font-weight:bold}
+.hero-icon{position:absolute;right:15px;bottom:25px;font-size:75px;opacity:.8}
+.section{display:flex;justify-content:space-between;align-items:center;margin:25px 2px 13px}
+.section h2{font-size:19px;margin:0}
+.section a{font-size:12px;color:var(--green);font-weight:bold;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.service{background:white;border-radius:17px;padding:15px 5px;text-align:center;box-shadow:0 4px 15px #243a1508;cursor:pointer}
+.service div{font-size:25px;margin-bottom:8px}
+.service small{font-size:10px;font-weight:bold}
+.card{background:white;padding:15px;border-radius:19px;margin-bottom:12px;box-shadow:0 4px 15px #243a1508}
+.doctor{display:flex;align-items:center;gap:12px}
+.docicon{width:55px;height:55px;border-radius:15px;background:var(--mint);display:grid;place-items:center;font-size:29px}
+.docinfo{flex:1}
+.docinfo b{font-size:14px}
+.docinfo p{font-size:11px;color:var(--muted);margin:5px 0}
+.rating{color:#e7a62b;font-size:12px}
+.price{font-weight:bold;color:var(--green)}
+.smallbtn{border:0;background:var(--mint);color:#387a24;padding:9px 13px;border-radius:20px;font-size:11px;font-weight:bold}
+.testrow{display:flex;justify-content:space-between;align-items:center}
+.testrow p{font-size:12px;color:var(--muted);margin:5px 0}
+.page{display:none}
+.page.active{display:block}
+.statgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.stat{background:white;border-radius:18px;padding:18px}
+.stat small{color:var(--muted)}
+.stat strong{display:block;font-size:23px;margin-top:9px}
+.member{display:flex;align-items:center;gap:12px}
+.membericon{width:44px;height:44px;background:var(--mint);border-radius:50%;display:grid;place-items:center;font-size:22px}
+input.field{width:100%;padding:13px;border:1px solid #e1e9dc;border-radius:12px;margin:7px 0 14px;outline-color:var(--green)}
+label{font-size:12px;font-weight:bold}
+.bottom{position:fixed;bottom:0;left:0;right:0;background:white;border-top:1px solid #edf0e9;display:flex;justify-content:space-around;padding:12px 5px calc(12px + env(safe-area-inset-bottom));z-index:5}
+.navbtn{border:0;background:transparent;color:#89918a;font-size:10px;display:grid;gap:4px;justify-items:center}
+.navbtn span{font-size:21px}
+.navbtn.active{color:var(--green);font-weight:bold}
+.notice{font-size:11px;color:#8a6a27;background:#fff8e8;padding:12px;border-radius:12px;line-height:1.5;margin:15px 0}
+footer{text-align:center;font-size:11px;color:var(--muted);padding:25px}
+@media(min-width:500px){main{padding:0 25px}}
+</style>
+</head>
+<body>
+<header>
+<div><div class="logo">✚ MEDIC</div><div class="tag">Your Family. Your Health. Our Responsibility.</div></div>
+<div class="avatar">🔔</div>
+</header>
+
+<main>
+<section id="home" class="page active">
+<div class="greeting">
+<small>Good morning 👋</small>
+<h1>Care for your <span>family.</span></h1>
+<p style="font-size:12px;color:var(--muted)">Your healthcare, all in one place.</p>
+</div>
+
+<div class="search">
+<span>📍</span>
+<input id="globalSearch" placeholder="Search doctors, tests, hospitals..." oninput="searchAll(this.value)">
+<span>🔍</span>
+</div>
+
+<div class="hero">
+<h2>Your family's health<br>matters most.</h2>
+<p>Find trusted doctors, compare diagnostic prices and manage your family's health.</p>
+<button class="primary" onclick="showPage('doctors')">Explore healthcare →</button>
+<div class="hero-icon">🩺</div>
+</div>
+
+<div class="section"><h2>Healthcare services</h2></div>
+<div class="grid">
+<div class="service" onclick="showPage('doctors')"><div>👨‍⚕️</div><small>Doctors</small></div>
+<div class="service" onclick="showPage('tests')"><div>🧪</div><small>Lab Tests</small></div>
+<div class="service" onclick="showPage('hospitals')"><div>🏥</div><small>Hospitals</small></div>
+<div class="service" onclick="showPage('family')"><div>👨‍👩‍👧</div><small>My Family</small></div>
+</div>
+
+<div class="section"><h2>Popular doctors</h2><a onclick="showPage('doctors')">See all →</a></div>
+<div id="homeDoctors"></div>
+
+<div class="section"><h2>Compare diagnostic tests</h2><a onclick="showPage('tests')">See all →</a></div>
+<div id="homeTests"></div>
+<div class="notice">Demo information: Doctor profiles, hospitals and prices displayed in this prototype are illustrative, not verified medical listings.</div>
+</section>
+
+<section id="doctors" class="page">
+<div class="section"><h2>Find Doctors 👨‍⚕️</h2></div>
+<p style="font-size:12px;color:var(--muted)">Find a specialist for your healthcare needs.</p>
+<input class="field" placeholder="Search doctor or specialty..." oninput="filterDoctors(this.value)">
+<div id="doctorList"></div>
+</section>
+
+<section id="tests" class="page">
+<div class="section"><h2>Diagnostic Tests 🧪</h2></div>
+<p style="font-size:12px;color:var(--muted)">Compare prices from diagnostic centers.</p>
+<input class="field" placeholder="Search a test..." oninput="filterTests(this.value)">
+<div id="testList"></div>
+<div class="notice">Prices shown are sample data. Confirm current prices and test requirements directly with the diagnostic center.</div>
+</section>
+
+<section id="hospitals" class="page">
+<div class="section"><h2>Hospitals & Centers 🏥</h2></div>
+<div id="hospitalList"></div>
+</section>
+
+<section id="family" class="page">
+<div class="section"><h2>Family Health ❤️</h2></div>
+<p style="font-size:12px;color:var(--muted)">Keep your family's healthcare organized.</p>
+<div id="familyList"></div>
+<div class="card">
+<h3>Add family member</h3>
+<label>Member name</label>
+<input class="field" id="memberName" placeholder="Enter name">
+<label>Relationship</label>
+<select class="field" id="memberRelation">
+<option>Father</option><option>Mother</option><option>Spouse</option><option>Son</option><option>Daughter</option><option>Other</option>
+</select>
+<button class="primary" onclick="addMember()">+ Add member</button>
+</div>
+</section>
+
+<section id="records" class="page">
+<div class="section"><h2>Medical Records 📁</h2></div>
+<div class="card">
+<h3>Save a medical record</h3>
+<label>Record title</label>
+<input class="field" id="recordTitle" placeholder="e.g. Blood test report">
+<label>Date</label>
+<input class="field" id="recordDate" type="date">
+<label>Notes</label>
+<input class="field" id="recordNote" placeholder="Optional notes">
+<button class="primary" onclick="addRecord()">Save record</button>
+</div>
+<div id="recordList"></div>
+<div class="notice">This prototype stores text records only in this browser. Do not enter real sensitive medical information until secure authentication and storage are implemented.</div>
+</section>
+
+<section id="expenses" class="page">
+<div class="section"><h2>Health Expenses 💰</h2></div>
+<div class="statgrid">
+<div class="stat"><small>Total expenses</small><strong id="totalExpense">৳0</strong></div>
+<div class="stat"><small>Transactions</small><strong id="expenseCount">0</strong></div>
+</div>
+<div class="card" style="margin-top:15px">
+<h3>Add expense</h3>
+<label>Expense description</label>
+<input class="field" id="expenseTitle" placeholder="Doctor fee, medicine...">
+<label>Amount (BDT)</label>
+<input class="field" id="expenseAmount" type="number" placeholder="Enter amount">
+<button class="primary" onclick="addExpense()">Add expense</button>
+</div>
+<div id="expenseList"></div>
+</section>
+
+<section id="appointments" class="page">
+<div class="section"><h2>My Appointments 📅</h2></div>
+<div id="appointmentList"></div>
+</section>
+
+<section id="profile" class="page">
+<div class="section"><h2>My Profile 👤</h2></div>
+<div class="card">
+<div class="avatar">👤</div>
+<h3>Welcome to MEDIC</h3>
+<p style="font-size:12px;color:var(--muted)">Your family healthcare companion.</p>
+<p style="font-size:12px">Account: Guest Demo</p>
+<button class="smallbtn" onclick="alert('Secure registration will be available in a future version.')">Create account (Coming soon)</button>
+</div>
+</section>
+
+<footer>✚ MEDIC<br>Your Family. Your Health. Our Responsibility.<br><br>Healthcare information platform</footer>
+</main>
+
+<nav class="bottom">
+<button class="navbtn active" onclick="showPage('home',this)"><span>⌂</span>Home</button>
+<button class="navbtn" onclick="showPage('doctors',this)"><span>⚕</span>Doctors</button>
+<button class="navbtn" onclick="showPage('family',this)"><span>♡</span>Family</button>
+<button class="navbtn" onclick="showPage('appointments',this)"><span>▦</span>Bookings</button>
+<button class="navbtn" onclick="showPage('profile',this)"><span>☻</span>Profile</button>
+</nav>
+
+<script>
+const doctors=[
+{name:"Dr. Sample Rahman",spec:"Medicine Specialist",place:"Demo Medical Center",fee:800,rating:"4.9"},
+{name:"Dr. Sample Ahmed",spec:"Cardiologist",place:"Demo Heart Clinic",fee:1000,rating:"4.8"},
+{name:"Dr. Sample Akter",spec:"Child Specialist",place:"Demo Care Hospital",fee:700,rating:"4.9"},
+{name:"Dr. Sample Hasan",spec:"Eye Specialist",place:"Demo Vision Center",fee:600,rating:"4.7"}
+];
+const tests=[
+{name:"CBC",center:"Demo Diagnostic Center A",price:500},
+{name:"CBC",center:"Demo Diagnostic Center B",price:400},
+{name:"Blood Sugar",center:"Demo Diagnostic Center A",price:200},
+{name:"Lipid Profile",center:"Demo Diagnostic Center B",price:900},
+{name:"TSH",center:"Demo Diagnostic Center C",price:700},
+{name:"Urine R/E",center:"Demo Diagnostic Center A",price:300}
+];
+const hospitals=[
+{name:"Demo Medical Center",area:"Panchlaish, Chattogram",type:"General Hospital"},
+{name:"Demo Heart Clinic",area:"GEC, Chattogram",type:"Specialist Clinic"},
+{name:"Demo Diagnostic Center",area:"Mehedibag, Chattogram",type:"Diagnostic Center"}
+];
+let members=JSON.parse(localStorage.getItem('medicMembers')||'[]');
+let records=JSON.parse(localStorage.getItem('medicRecords')||'[]');
+let expenses=JSON.parse(localStorage.getItem('medicExpenses')||'[]');
+let appointments=JSON.parse(localStorage.getItem('medicAppointments')||'[]');
+
+function money(n){return '৳'+Number(n).toLocaleString('en-IN')}
+function save(){localStorage.setItem('medicMembers',JSON.stringify(members));localStorage.setItem('medicRecords',JSON.stringify(records));localStorage.setItem('medicExpenses',JSON.stringify(expenses));localStorage.setItem('medicAppointments',JSON.stringify(appointments))}
+function showPage(id,btn){
+document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+document.querySelectorAll('.navbtn').forEach(b=>b.classList.remove('active'));
+if(btn)btn.classList.add('active');
+else document.querySelectorAll('.navbtn').forEach(b=>{if(b.textContent.toLowerCase().includes(id))b.classList.add('active')});
+if(id==='family')renderMembers();
+if(id==='records')renderRecords();
+if(id==='expenses')renderExpenses();
+if(id==='appointments')renderAppointments();
+window.scrollTo(0,0)
+}
+function doctorCard(d){return `<div class="card doctor"><div class="docicon">👨‍⚕️</div><div class="docinfo"><b>${d.name}</b><p>${d.spec} · ${d.place}</p><span class="rating">★ ${d.rating}</span> <span class="price">${money(d.fee)}</span></div><button class="smallbtn" onclick="book('${d.name}')">Book</button></div>`}
+function testCard(t){return `<div class="card testrow"><div><b>${t.name}</b><p>${t.center}</p></div><div style="text-align:right"><div class="price">${money(t.price)}</div><button class="smallbtn" onclick="bookTest('${t.name}','${t.center}')">Book</button></div></div>`}
+function renderDoctors(){document.getElementById('doctorList').innerHTML=doctors.map(doctorCard).join('');document.getElementById('homeDoctors').innerHTML=doctors.slice(0,2).map(doctorCard).join('')}
+function renderTests(){document.getElementById('testList').innerHTML=tests.map(testCard).join('');document.getElementById('homeTests').innerHTML=tests.slice(0,3).map(testCard).join('')}
+function renderHospitals(){document.getElementById('hospitalList').innerHTML=hospitals.map(h=>`<div class="card"><h3>🏥 ${h.name}</h3><p style="font-size:12px;color:var(--muted)">${h.type}</p><p style="font-size:12px">📍 ${h.area}</p></div>`).join('')}
+function filterDoctors(q){document.getElementById('doctorList').innerHTML=doctors.filter(d=>(d.name+d.spec+d.place).toLowerCase().includes(q.toLowerCase())).map(doctorCard).join('')||'No matching demo doctors found.'}
+function filterTests(q){document.getElementById('testList').innerHTML=tests.filter(t=>(t.name+t.center).toLowerCase().includes(q.toLowerCase())).map(testCard).join('')||'No matching demo tests found.'}
+function searchAll(q){if(!q)return;showPage('doctors');document.querySelector('#doctors input').value=q;filterDoctors(q)}
+function book(name){appointments.push({name,kind:'Doctor appointment',date:new Date().toLocaleDateString()});save();alert('Demo booking saved. This is not a real appointment.');}
+function bookTest(name,center){appointments.push({name:name+' - '+center,kind:'Diagnostic test',date:new Date().toLocaleDateString()});save();alert('Demo request saved. Contact the center to confirm.');}
+function renderAppointments(){document.getElementById('appointmentList').innerHTML=appointments.length?appointments.map(a=>`<div class="card"><b>${a.kind}</b><p>${a.name}</p><small>${a.date} · Demo request</small></div>`).join(''):'<div class="card">No bookings yet.</div>'}
+function addMember(){let n=document.getElementById('memberName').value.trim();if(!n)return alert('Enter a name');members.push({name:n,relation:document.getElementById('memberRelation').value});save();document.getElementById('memberName').value='';renderMembers()}
+function renderMembers(){document.getElementById('familyList').innerHTML=members.map((m,i)=>`<div class="card member"><div class="membericon">👤</div><div style="flex:1"><b>${m.name}</b><p style="font-size:11px;color:var(--muted)">${m.relation}</p></div><button class="smallbtn" onclick="removeMember(${i})">Remove</button></div>`).join('')||'<div class="card">Add your first family member below.</div>'}
+function removeMember(i){members.splice(i,1);save();renderMembers()}
+function addRecord(){let t=document.getElementById('recordTitle').value.trim();if(!t)return alert('Enter record title');records.push({title:t,date:document.getElementById('recordDate').value,note:document.getElementById('recordNote').value});save();renderRecords();alert('Demo record saved in this browser.')}
+function renderRecords(){document.getElementById('recordList').innerHTML=records.map((r,i)=>`<div class="card"><b>${r.title}</b><p style="font-size:12px">${r.date||'Date not added'}</p><p style="font-size:12px">${r.note||''}</p><button class="smallbtn" onclick="records.splice(${i},1);save();renderRecords()">Delete</button></div>`).join('')||'<div class="card">No records added.</div>'}
+function addExpense(){let t=document.getElementById('expenseTitle').value.trim(),a=Number(document.getElementById('expenseAmount').value);if(!t||a<=0)return alert('Enter a description and valid amount');expenses.push({title:t,amount:a});save();renderExpenses()}
+function renderExpenses(){let total=expenses.reduce((s,e)=>s+e.amount,0);document.getElementById('totalExpense').textContent=money(total);document.getElementById('expenseCount').textContent=expenses.length;document.getElementById('expenseList').innerHTML=expenses.map((e,i)=>`<div class="card testrow"><b>${e.title}</b><span class="price">${money(e.amount)}</span><button class="smallbtn" onclick="expenses.splice(${i},1);save();renderExpenses()">Delete</button></div>`).join('')||'<div class="card">No expenses added.</div>'}
+renderDoctors();renderTests();renderHospitals();
+</script>
+</body>
+</html>
