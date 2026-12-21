@@ -1,210 +1,14 @@
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#f5f9ef">
-<title>MEDIC | Your Family Healthcare</title>
+<!doctype html><html lang="bn"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CareBangla • পরিবারের স্বাস্থ্যসেবা</title>
 <style>
-:root{--green:#65b83f;--dark:#183321;--mint:#eaf5e5;--bg:#f7f9f4;--white:#fff;--muted:#879187}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--dark);font-family:Arial,sans-serif;padding-bottom:90px}
-button,input{font:inherit}
-button{cursor:pointer}
-header{padding:22px 20px 12px;display:flex;justify-content:space-between;align-items:center}
-.logo{font-size:27px;font-weight:900;letter-spacing:2px;color:var(--green)}
-.tag{font-size:11px;color:var(--muted);margin-top:3px}
-.avatar{width:42px;height:42px;border-radius:50%;background:var(--mint);display:grid;place-items:center;font-size:21px}
-main{max-width:600px;margin:auto;padding:0 17px}
-.greeting{margin:15px 3px 20px}
-.greeting small{color:var(--muted)}
-h1{font-size:26px;margin:7px 0;font-weight:800}
-h1 span{color:var(--green)}
-.search{background:white;padding:15px;border-radius:17px;display:flex;gap:10px;box-shadow:0 5px 20px #243a1510;margin-bottom:20px}
-.search input{border:0;outline:0;width:100%;background:transparent}
-.hero{background:linear-gradient(125deg,#e2f3d9,#f0eafa);padding:23px;border-radius:23px;margin-bottom:24px;position:relative;overflow:hidden}
-.hero h2{font-size:24px;margin:0 0 8px}
-.hero p{font-size:13px;line-height:1.6;color:#526052;max-width:260px}
-.primary{border:0;background:#183321;color:white;padding:12px 20px;border-radius:30px;font-weight:bold}
-.hero-icon{position:absolute;right:15px;bottom:25px;font-size:75px;opacity:.8}
-.section{display:flex;justify-content:space-between;align-items:center;margin:25px 2px 13px}
-.section h2{font-size:19px;margin:0}
-.section a{font-size:12px;color:var(--green);font-weight:bold;cursor:pointer}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-.service{background:white;border-radius:17px;padding:15px 5px;text-align:center;box-shadow:0 4px 15px #243a1508;cursor:pointer}
-.service div{font-size:25px;margin-bottom:8px}
-.service small{font-size:10px;font-weight:bold}
-.card{background:white;padding:15px;border-radius:19px;margin-bottom:12px;box-shadow:0 4px 15px #243a1508}
-.doctor{display:flex;align-items:center;gap:12px}
-.docicon{width:55px;height:55px;border-radius:15px;background:var(--mint);display:grid;place-items:center;font-size:29px}
-.docinfo{flex:1}
-.docinfo b{font-size:14px}
-.docinfo p{font-size:11px;color:var(--muted);margin:5px 0}
-.rating{color:#e7a62b;font-size:12px}
-.price{font-weight:bold;color:var(--green)}
-.smallbtn{border:0;background:var(--mint);color:#387a24;padding:9px 13px;border-radius:20px;font-size:11px;font-weight:bold}
-.testrow{display:flex;justify-content:space-between;align-items:center}
-.testrow p{font-size:12px;color:var(--muted);margin:5px 0}
-.page{display:none}
-.page.active{display:block}
-.statgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.stat{background:white;border-radius:18px;padding:18px}
-.stat small{color:var(--muted)}
-.stat strong{display:block;font-size:23px;margin-top:9px}
-.member{display:flex;align-items:center;gap:12px}
-.membericon{width:44px;height:44px;background:var(--mint);border-radius:50%;display:grid;place-items:center;font-size:22px}
-input.field{width:100%;padding:13px;border:1px solid #e1e9dc;border-radius:12px;margin:7px 0 14px;outline-color:var(--green)}
-label{font-size:12px;font-weight:bold}
-.bottom{position:fixed;bottom:0;left:0;right:0;background:white;border-top:1px solid #edf0e9;display:flex;justify-content:space-around;padding:12px 5px calc(12px + env(safe-area-inset-bottom));z-index:5}
-.navbtn{border:0;background:transparent;color:#89918a;font-size:10px;display:grid;gap:4px;justify-items:center}
-.navbtn span{font-size:21px}
-.navbtn.active{color:var(--green);font-weight:bold}
-.notice{font-size:11px;color:#8a6a27;background:#fff8e8;padding:12px;border-radius:12px;line-height:1.5;margin:15px 0}
-footer{text-align:center;font-size:11px;color:var(--muted);padding:25px}
-@media(min-width:500px){main{padding:0 25px}}
+*{box-sizing:border-box}body{margin:0;background:#f3f7f8;color:#103349;font:16px/1.55 "Noto Sans Bengali",Arial,sans-serif;overflow-wrap:anywhere}main{max-width:1040px;margin:auto;padding:24px 18px 116px}header,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:10px}header{margin-bottom:22px}strong{font:800 24px Arial;letter-spacing:-1px}strong span,b{color:#007767}strong i{font-style:normal;background:#007767;color:white;padding:3px 8px;border-radius:12px;margin-right:6px}small,p,footer{color:#536b7b}p,h2,h3{margin:5px 0}button,input,select{font:inherit;border:1px solid #dce6ea;border-radius:13px;padding:11px;max-width:100%;min-width:0;background:white;color:inherit}button{cursor:pointer;font-weight:bold;transition:.16s}button:hover{transform:translateY(-2px);border-color:#148c7b}button:focus-visible{outline:3px solid orange}button.primary{background:#007767;color:white;border:none}header button,.tag{background:#d9f4e9;color:#086353;font-size:13px;border:none;border-radius:30px;padding:7px 12px}
+.hero{position:relative;background:linear-gradient(118deg,#10334b,#006d68);padding:clamp(21px,4vw,46px);border-radius:26px;color:white;overflow:hidden}.hero svg{position:absolute;right:2%;top:3%;height:94%;width:36%}.hero h1{position:relative;line-height:1.28;font-size:clamp(25px,4vw,44px);margin:14px 0 22px;letter-spacing:-.5px}.hero span{color:#94f1d1}.hero button{position:relative;color:#103349;background:#ffda8d;border:none;padding:12px 19px}
+.grid,.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:16px 0}.tiles{grid-template-columns:repeat(4,1fr)}.tiles button{text-align:left;padding:16px}.tiles svg{display:block;background:#dcf6ef;color:#007767;padding:10px;width:46px;height:46px;border-radius:15px;margin-bottom:12px}.tiles button:nth-child(even) svg{background:#e7edff;color:#415cb1}
+article,form{background:white;padding:18px;border:1px solid #e1e9ec;border-radius:19px;margin:12px 0;box-shadow:0 5px 20px #15335405}.grid article{margin:0}.row>div{min-width:0}.row button{flex-shrink:0}.line{border-bottom:1px solid #e8edef;padding:10px 0}label{display:block;margin:10px 0}input:not([type=checkbox]),select{width:100%;margin-top:4px}input[type=checkbox]{width:20px;height:20px;accent-color:#007767;vertical-align:middle}.big{font-size:25px}nav{position:fixed;bottom:10px;left:50%;transform:translateX(-50%);width:min(96%,680px);padding:7px;background:white;border:1px solid #dde8ec;border-radius:23px;box-shadow:0 6px 32px #15335420;gap:2px}nav button{flex:1;border:0;font-size:13px;padding:8px 1px;color:#506575}nav svg{display:block;margin:0 auto 3px}.active{background:#daf6ee;color:#006655}footer{font-size:13px;margin-top:26px}#notice{background:#fff0cb;color:#674408;position:sticky;top:5px;z-index:1;border-radius:14px}#notice:not(:empty){padding:12px}progress{width:100%;accent-color:#008778}
+@media(max-width:650px){.grid,.tiles{grid-template-columns:1fr}.tiles{grid-template-columns:1fr 1fr;gap:9px}.tiles button{padding:12px}.hero svg{right:-3%;top:-5%}strong{font-size:21px}main{padding:18px 13px 115px}article{padding:14px}h2{font-size:21px}.row{gap:6px}header button{font-size:12px}}
 </style>
-</head>
-<body>
-<header>
-<div><div class="logo">✚ MEDIC</div><div class="tag">Your Family. Your Health. Our Responsibility.</div></div>
-<div class="avatar">🔔</div>
-</header>
-
-<main>
-<section id="home" class="page active">
-<div class="greeting">
-<small>Good morning 👋</small>
-<h1>Care for your <span>family.</span></h1>
-<p style="font-size:12px;color:var(--muted)">Your healthcare, all in one place.</p>
-</div>
-
-<div class="search">
-<span>📍</span>
-<input id="globalSearch" placeholder="Search doctors, tests, hospitals..." oninput="searchAll(this.value)">
-<span>🔍</span>
-</div>
-
-<div class="hero">
-<h2>Your family's health<br>matters most.</h2>
-<p>Find trusted doctors, compare diagnostic prices and manage your family's health.</p>
-<button class="primary" onclick="showPage('doctors')">Explore healthcare →</button>
-<div class="hero-icon">🩺</div>
-</div>
-
-<div class="section"><h2>Healthcare services</h2></div>
-<div class="grid">
-<div class="service" onclick="showPage('doctors')"><div>👨‍⚕️</div><small>Doctors</small></div>
-<div class="service" onclick="showPage('tests')"><div>🧪</div><small>Lab Tests</small></div>
-<div class="service" onclick="showPage('hospitals')"><div>🏥</div><small>Hospitals</small></div>
-<div class="service" onclick="showPage('family')"><div>👨‍👩‍👧</div><small>My Family</small></div>
-</div>
-
-<div class="section"><h2>Popular doctors</h2><a onclick="showPage('doctors')">See all →</a></div>
-<div id="homeDoctors"></div>
-
-<div class="section"><h2>Compare diagnostic tests</h2><a onclick="showPage('tests')">See all →</a></div>
-<div id="homeTests"></div>
-<div class="notice">Demo information: Doctor profiles, hospitals and prices displayed in this prototype are illustrative, not verified medical listings.</div>
-</section>
-
-<section id="doctors" class="page">
-<div class="section"><h2>Find Doctors 👨‍⚕️</h2></div>
-<p style="font-size:12px;color:var(--muted)">Find a specialist for your healthcare needs.</p>
-<input class="field" placeholder="Search doctor or specialty..." oninput="filterDoctors(this.value)">
-<div id="doctorList"></div>
-</section>
-
-<section id="tests" class="page">
-<div class="section"><h2>Diagnostic Tests 🧪</h2></div>
-<p style="font-size:12px;color:var(--muted)">Compare prices from diagnostic centers.</p>
-<input class="field" placeholder="Search a test..." oninput="filterTests(this.value)">
-<div id="testList"></div>
-<div class="notice">Prices shown are sample data. Confirm current prices and test requirements directly with the diagnostic center.</div>
-</section>
-
-<section id="hospitals" class="page">
-<div class="section"><h2>Hospitals & Centers 🏥</h2></div>
-<div id="hospitalList"></div>
-</section>
-
-<section id="family" class="page">
-<div class="section"><h2>Family Health ❤️</h2></div>
-<p style="font-size:12px;color:var(--muted)">Keep your family's healthcare organized.</p>
-<div id="familyList"></div>
-<div class="card">
-<h3>Add family member</h3>
-<label>Member name</label>
-<input class="field" id="memberName" placeholder="Enter name">
-<label>Relationship</label>
-<select class="field" id="memberRelation">
-<option>Father</option><option>Mother</option><option>Spouse</option><option>Son</option><option>Daughter</option><option>Other</option>
-</select>
-<button class="primary" onclick="addMember()">+ Add member</button>
-</div>
-</section>
-
-<section id="records" class="page">
-<div class="section"><h2>Medical Records 📁</h2></div>
-<div class="card">
-<h3>Save a medical record</h3>
-<label>Record title</label>
-<input class="field" id="recordTitle" placeholder="e.g. Blood test report">
-<label>Date</label>
-<input class="field" id="recordDate" type="date">
-<label>Notes</label>
-<input class="field" id="recordNote" placeholder="Optional notes">
-<button class="primary" onclick="addRecord()">Save record</button>
-</div>
-<div id="recordList"></div>
-<div class="notice">This prototype stores text records only in this browser. Do not enter real sensitive medical information until secure authentication and storage are implemented.</div>
-</section>
-
-<section id="expenses" class="page">
-<div class="section"><h2>Health Expenses 💰</h2></div>
-<div class="statgrid">
-<div class="stat"><small>Total expenses</small><strong id="totalExpense">৳0</strong></div>
-<div class="stat"><small>Transactions</small><strong id="expenseCount">0</strong></div>
-</div>
-<div class="card" style="margin-top:15px">
-<h3>Add expense</h3>
-<label>Expense description</label>
-<input class="field" id="expenseTitle" placeholder="Doctor fee, medicine...">
-<label>Amount (BDT)</label>
-<input class="field" id="expenseAmount" type="number" placeholder="Enter amount">
-<button class="primary" onclick="addExpense()">Add expense</button>
-</div>
-<div id="expenseList"></div>
-</section>
-
-<section id="appointments" class="page">
-<div class="section"><h2>My Appointments 📅</h2></div>
-<div id="appointmentList"></div>
-</section>
-
-<section id="profile" class="page">
-<div class="section"><h2>My Profile 👤</h2></div>
-<div class="card">
-<div class="avatar">👤</div>
-<h3>Welcome to MEDIC</h3>
-<p style="font-size:12px;color:var(--muted)">Your family healthcare companion.</p>
-<p style="font-size:12px">Account: Guest Demo</p>
-<button class="smallbtn" onclick="alert('Secure registration will be available in a future version.')">Create account (Coming soon)</button>
-</div>
-</section>
-
-<footer>✚ MEDIC<br>Your Family. Your Health. Our Responsibility.<br><br>Healthcare information platform</footer>
-</main>
-
-<nav class="bottom">
-<button class="navbtn active" onclick="showPage('home',this)"><span>⌂</span>Home</button>
-<button class="navbtn" onclick="showPage('doctors',this)"><span>⚕</span>Doctors</button>
-<button class="navbtn" onclick="showPage('family',this)"><span>♡</span>Family</button>
-<button class="navbtn" onclick="showPage('appointments',this)"><span>▦</span>Bookings</button>
-<button class="navbtn" onclick="showPage('profile',this)"><span>☻</span>Profile</button>
-</nav>
-
+<main><header><strong><i>+</i>Care<span>Bangla</span></strong><button onclick="go('places')">চট্টগ্রাম · ডেমো</button></header><div id="notice" role="status"></div><div id="app"></div><footer>CareBangla • কনসেপ্ট ডেমো। চিকিৎসক, কেন্দ্র, দাম ও সময় কাল্পনিক। বাস্তব সিরিয়াল, পেমেন্ট বা রিপোর্ট সংযোগ নেই। তথ্য শুধু এই ব্রাউজারে থাকে। আসল রোগীর তথ্য দেবেন না।</footer></main><nav></nav>
 <script>
+
 const doctors=[
 {name:"Dr. Sample Rahman",spec:"Medicine Specialist",place:"Demo Medical Center",fee:800,rating:"4.9"},
 {name:"Dr. Sample Ahmed",spec:"Cardiologist",place:"Demo Heart Clinic",fee:1000,rating:"4.8"},
@@ -224,44 +28,50 @@ const hospitals=[
 {name:"Demo Heart Clinic",area:"GEC, Chattogram",type:"Specialist Clinic"},
 {name:"Demo Diagnostic Center",area:"Mehedibag, Chattogram",type:"Diagnostic Center"}
 ];
-let members=JSON.parse(localStorage.getItem('medicMembers')||'[]');
-let records=JSON.parse(localStorage.getItem('medicRecords')||'[]');
-let expenses=JSON.parse(localStorage.getItem('medicExpenses')||'[]');
-let appointments=JSON.parse(localStorage.getItem('medicAppointments')||'[]');
 
-function money(n){return '৳'+Number(n).toLocaleString('en-IN')}
-function save(){localStorage.setItem('medicMembers',JSON.stringify(members));localStorage.setItem('medicRecords',JSON.stringify(records));localStorage.setItem('medicExpenses',JSON.stringify(expenses));localStorage.setItem('medicAppointments',JSON.stringify(appointments))}
-function showPage(id,btn){
-document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
-document.getElementById(id).classList.add('active');
-document.querySelectorAll('.navbtn').forEach(b=>b.classList.remove('active'));
-if(btn)btn.classList.add('active');
-else document.querySelectorAll('.navbtn').forEach(b=>{if(b.textContent.toLowerCase().includes(id))b.classList.add('active')});
-if(id==='family')renderMembers();
-if(id==='records')renderRecords();
-if(id==='expenses')renderExpenses();
-if(id==='appointments')renderAppointments();
-window.scrollTo(0,0)
+const $=s=>document.querySelector(s),esc=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),money=v=>'৳'+v.toLocaleString('bn-BD')
+const paths={home:'M3 10 12 3 21 10V21H15V14H9V21H3Z',docs:'M4 3V9A5 5 0 0 0 14 9V3M9 14V16A5 5 0 0 0 19 16V12M17 10A2 2 0 1 0 21 10A2 2 0 1 0 17 10',lab:'M8 3H16M10 3V10L4 20H20L14 10V3M8 14H16',places:'M4 21V4H20V21H4M9 10H15M12 7V13M10 21V17H14V21',family:'M12 21L3 12C-2 4 7 0 12 7C17 0 26 4 21 12Z',orders:'M4 5H20V21H4ZM4 10H20M8 3V7M16 3V7M8 15L11 18L16 13',more:'M4 6H20M4 12H20M4 18H20'}
+const icon=k=>'<svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="'+paths[k]+'"/></svg>'
+const labels={home:'হোম',docs:'ডাক্তার',lab:'টেস্ট',places:'হাসপাতাল',family:'পরিবার',orders:'বুকিং',more:'আরও',records:'রেকর্ড',expenses:'খরচ'}
+const btn=(title,action,c='')=>`<button class="${c}" onclick="${action}">${title}</button>`,link=(k,t)=>btn(t||labels[k],"go('"+k+"')")
+let data={},page='home',selected=new Set([0]),doc=-1,center=0,patient=0
+for(let k of ['Members','Expenses','Records','Appointments','Reminders']){
+ try{data[k]=JSON.parse(localStorage.getItem('medic'+k)||'[]')}catch{data[k]=[]}
 }
-function doctorCard(d){return `<div class="card doctor"><div class="docicon">👨‍⚕️</div><div class="docinfo"><b>${d.name}</b><p>${d.spec} · ${d.place}</p><span class="rating">★ ${d.rating}</span> <span class="price">${money(d.fee)}</span></div><button class="smallbtn" onclick="book('${d.name}')">Book</button></div>`}
-function testCard(t){return `<div class="card testrow"><div><b>${t.name}</b><p>${t.center}</p></div><div style="text-align:right"><div class="price">${money(t.price)}</div><button class="smallbtn" onclick="bookTest('${t.name}','${t.center}')">Book</button></div></div>`}
-function renderDoctors(){document.getElementById('doctorList').innerHTML=doctors.map(doctorCard).join('');document.getElementById('homeDoctors').innerHTML=doctors.slice(0,2).map(doctorCard).join('')}
-function renderTests(){document.getElementById('testList').innerHTML=tests.map(testCard).join('');document.getElementById('homeTests').innerHTML=tests.slice(0,3).map(testCard).join('')}
-function renderHospitals(){document.getElementById('hospitalList').innerHTML=hospitals.map(h=>`<div class="card"><h3>🏥 ${h.name}</h3><p style="font-size:12px;color:var(--muted)">${h.type}</p><p style="font-size:12px">📍 ${h.area}</p></div>`).join('')}
-function filterDoctors(q){document.getElementById('doctorList').innerHTML=doctors.filter(d=>(d.name+d.spec+d.place).toLowerCase().includes(q.toLowerCase())).map(doctorCard).join('')||'No matching demo doctors found.'}
-function filterTests(q){document.getElementById('testList').innerHTML=tests.filter(t=>(t.name+t.center).toLowerCase().includes(q.toLowerCase())).map(testCard).join('')||'No matching demo tests found.'}
-function searchAll(q){if(!q)return;showPage('doctors');document.querySelector('#doctors input').value=q;filterDoctors(q)}
-function book(name){appointments.push({name,kind:'Doctor appointment',date:new Date().toLocaleDateString()});save();alert('Demo booking saved. This is not a real appointment.');}
-function bookTest(name,center){appointments.push({name:name+' - '+center,kind:'Diagnostic test',date:new Date().toLocaleDateString()});save();alert('Demo request saved. Contact the center to confirm.');}
-function renderAppointments(){document.getElementById('appointmentList').innerHTML=appointments.length?appointments.map(a=>`<div class="card"><b>${a.kind}</b><p>${a.name}</p><small>${a.date} · Demo request</small></div>`).join(''):'<div class="card">No bookings yet.</div>'}
-function addMember(){let n=document.getElementById('memberName').value.trim();if(!n)return alert('Enter a name');members.push({name:n,relation:document.getElementById('memberRelation').value});save();document.getElementById('memberName').value='';renderMembers()}
-function renderMembers(){document.getElementById('familyList').innerHTML=members.map((m,i)=>`<div class="card member"><div class="membericon">👤</div><div style="flex:1"><b>${m.name}</b><p style="font-size:11px;color:var(--muted)">${m.relation}</p></div><button class="smallbtn" onclick="removeMember(${i})">Remove</button></div>`).join('')||'<div class="card">Add your first family member below.</div>'}
-function removeMember(i){members.splice(i,1);save();renderMembers()}
-function addRecord(){let t=document.getElementById('recordTitle').value.trim();if(!t)return alert('Enter record title');records.push({title:t,date:document.getElementById('recordDate').value,note:document.getElementById('recordNote').value});save();renderRecords();alert('Demo record saved in this browser.')}
-function renderRecords(){document.getElementById('recordList').innerHTML=records.map((r,i)=>`<div class="card"><b>${r.title}</b><p style="font-size:12px">${r.date||'Date not added'}</p><p style="font-size:12px">${r.note||''}</p><button class="smallbtn" onclick="records.splice(${i},1);save();renderRecords()">Delete</button></div>`).join('')||'<div class="card">No records added.</div>'}
-function addExpense(){let t=document.getElementById('expenseTitle').value.trim(),a=Number(document.getElementById('expenseAmount').value);if(!t||a<=0)return alert('Enter a description and valid amount');expenses.push({title:t,amount:a});save();renderExpenses()}
-function renderExpenses(){let total=expenses.reduce((s,e)=>s+e.amount,0);document.getElementById('totalExpense').textContent=money(total);document.getElementById('expenseCount').textContent=expenses.length;document.getElementById('expenseList').innerHTML=expenses.map((e,i)=>`<div class="card testrow"><b>${e.title}</b><span class="price">${money(e.amount)}</span><button class="smallbtn" onclick="expenses.splice(${i},1);save();renderExpenses()">Delete</button></div>`).join('')||'<div class="card">No expenses added.</div>'}
-renderDoctors();renderTests();renderHospitals();
-</script>
-</body>
-</html>
+const {Members,Expenses,Records,Appointments,Reminders}=data
+function save(k){try{localStorage.setItem('medic'+k,JSON.stringify(data[k]))}catch{$('#notice').textContent='এই ব্রাউজারে পরিবর্তন সংরক্ষণ করা যায়নি।'}}
+const names=['CBC','Blood Sugar','Lipid Profile','TSH','Urine R/E'],prices=[[500,200,950,800,300],[400,260,900,850,350],[480,190,980,700,290]],areas=['পাঁচলাইশ','জিইসি','মেহেদীবাগ'],labName=i=>'Demo Diagnostic Center '+'ABC'[i]
+function total(i){return [...selected].reduce((sum,j)=>sum+prices[i][j],doctors[doc]?.fee||0)}
+const list=(a,fn)=>a.map(fn).join('')||'<article>এখনো কিছু যোগ করা হয়নি।</article>'
+const people=()=>['আমি',...Members.map(m=>m.name)]
+const who=()=>'<label>কার জন্য<select onchange="patient=+this.value">'+people().map((v,i)=>`<option value="${i}" ${patient===i?'selected':''}>${esc(v)}</option>`).join('')+'</select></label>'
+const remove=(k,i)=>btn('মুছুন',`drop('${k}',${i})`)
+function drop(k,i){if(confirm('এই তথ্যটি মুছবেন?')){data[k].splice(i,1);save(k);patient=0;go(page)}}
+function home(){return `<div class="hero"><span>আপনার পরিবার · আপনার যত্ন</span><h1>চিকিৎসার খরচ<br>আগেই <span>জেনে নিন</span></h1>
+<svg viewBox="0 0 240 240" fill="none"><circle cx="120" cy="120" r="111" fill="#adf3d9" opacity=".13"/><circle cx="120" cy="120" r="93" stroke="#95dfcd" stroke-dasharray="3 6"/><g transform="rotate(11 120 120)"><rect x="60" y="41" width="127" height="165" rx="18" fill="#53bfae"/><rect x="54" y="34" width="127" height="165" rx="18" fill="#ebfff9"/><rect x="88" y="24" width="59" height="24" rx="10" fill="#ffda8d"/><path d="M76 83H101L112 65L124 97L133 83H159M78 121H151M78 143H130M78 165H111" stroke="#138a7c" stroke-width="7" stroke-linecap="round"/></g><circle cx="178" cy="174" r="36" fill="#ffda8d"/><path d="M178 158V190M162 174H194" stroke="#124252" stroke-width="10" stroke-linecap="round"/></svg>
+${link('lab','খরচ তুলনা করুন →')}</div>
+<div class="tiles">${['docs','lab','places','family'].map((k,i)=>link(k,icon(k)+['ডাক্তার খুঁজুন','ল্যাব টেস্ট','হাসপাতাল ও কেন্দ্র','পরিবারের যত্ন'][i])).join('')}</div>
+<div class="row"><h2>আজকের পরিকল্পনা</h2>${link('orders','বুকিং দেখুন')}</div>
+<article>${Reminders.length?Reminders.map(r=>esc(r.time+' · '+r.person+' · '+r.title)).join('<br>'):'ওষুধ বা ফলোআপের সময় ঠিক করে রাখুন।'}<p>${link('family','রিমাইন্ডার যোগ করুন +')}</p></article>
+<div class="row"><h2>চিকিৎসক</h2>${link('docs','সব দেখুন →')}</div><div class="grid">${doctors.slice(0,2).map(card).join('')}</div>`}
+function card(d){let i=doctors.indexOf(d);return `<article><span class="tag">${d.spec}</span><h3>${d.name}</h3><p>${d.place}</p><div class="row"><b class="big">${money(d.fee)}</b>${btn('সিরিয়াল নিন',`doc=${i};selected.clear();go('lab')`,'primary')}</div></article>`}
+function search(q){$('#results').innerHTML=doctors.filter((d,i)=>(Object.values(d).join(' ')+['মেডিসিন','হৃদরোগ','শিশু','চোখ'][i]).toLowerCase().includes(q.toLowerCase().trim())).map(card).join('')||'কোনো ফল পাওয়া যায়নি।'}
+function lab(){return `<h2>চিকিৎসার আনুমানিক খরচ</h2><p>প্রেসক্রিপশন অনুযায়ী বাছুন। শুধু নির্বাচিত সেবার দাম যোগ হবে।</p><div class="grid"><article><label>চিকিৎসক<select onchange="doc=+this.value;go('lab',false)"><option value="-1">ভিজিট ছাড়া</option>${doctors.map((d,i)=>`<option value="${i}" ${doc===i?'selected':''}>${d.name} · ${money(d.fee)}</option>`).join('')}</select></label><h3>পরীক্ষার তালিকা</h3>${names.map((v,i)=>`<label class="line"><input type="checkbox" ${selected.has(i)?'checked':''} onchange="this.checked?selected.add(${i}):selected.delete(${i});go('lab',false)"> ${v}</label>`).join('')}</article><div>${!selected.size?(doc<0?'একটি সেবা বাছুন।':offer(0)):[0,1,2].sort((a,b)=>total(a)-total(b)).map(offer).join('')}</div></div>`}
+function offer(i){return `<article style="margin-bottom:12px"><h3>${selected.size?labName(i)+' · '+areas[i]:doctors[doc].place}</h3><p>${[...selected].map(j=>names[j]+' '+money(prices[i][j])).join(' · ')} ${doc>=0?'ভিজিট '+money(doctors[doc].fee):''}</p><div class="row"><b class="big">${money(total(i))}</b>${btn('সময় বাছুন',`center=${i};go('book')`,'primary')}</div></article>`}
+function today(){let d=new Date();return new Date(+d-d.getTimezoneOffset()*60000).toISOString().slice(0,10)}
+function booking(){return `<h2>বুকিং পর্যালোচনা</h2><article>${summary()}<h3>মোট ${money(total(center))}</h3>${link('lab','পরিবর্তন')}</article><form onsubmit="reserve(event)">${who()}<label>তারিখ<input required type="date" name="day" min="${today()}"></label><label>সময়<select name="slot"><option>10:00</option><option>15:00</option><option>18:00</option></select></label><label>পেমেন্ট পছন্দ<select name="method"><option>কেন্দ্রে</option><option>অনলাইন (সিমুলেশন)</option></select></label><p>ডেমোতে টাকা কাটা হবে না। কোনো প্রতিষ্ঠানে অনুরোধ যাবে না।</p><button class="primary">ডেমো বুকিং সংরক্ষণ</button></form>`}
+function summary(){return [doc>=0?doctors[doc].name+' · '+doctors[doc].place:'',selected.size?labName(center)+' — '+[...selected].map(j=>names[j]).join(', '):''].filter(Boolean).join(' / ')}
+function reserve(e){e.preventDefault();let f=new FormData(e.target),date=f.get('day')+'T'+f.get('slot'),person=people()[patient];if(new Date(date)<=new Date())return alert('ভবিষ্যতের সময় দিন');if(Appointments.some(a=>a.date===date&&a.person===person))return alert('এই সময়ে বুকিং আছে');Appointments.unshift({person,date,name:summary(),kind:f.get('method')+' · '+money(total(center)),step:selected.size?0:null});save('Appointments');go('orders')}
+function orders(){return '<h2>বুকিং ও রিপোর্ট</h2><p>নমুনা অগ্রগতি নিজে বদলে দেখুন।</p>'+list(Appointments,(a,i)=>`<article><b>${esc(a.person)} · ${esc(a.date.replace('T',' '))}</b><h3>${esc(a.name)}</h3><p>${esc(a.kind)}</p>${Number.isInteger(a.step)?`<progress max="4" value="${a.step+1}"></progress><p>${['বুকিং হয়েছে','নমুনা সংগ্রহ হয়েছে','পরীক্ষা চলছে','রিপোর্ট প্রস্তুত'][a.step]}</p>${a.step<3?btn('পরের ধাপ',`Appointments[${i}].step++;save('Appointments');go('orders')`):''}`:''} ${remove('Appointments',i)}</article>`)}
+function editor(k,title,extra=''){return `<form onsubmit="add(event,'${k}')">${k==='Members'?'':who()}<label>${title}<input required maxlength="70" name="title"></label>${extra}<button class="primary">যোগ করুন</button></form>`}
+function add(e,k){e.preventDefault();let v=Object.fromEntries(new FormData(e.target));v.title=v.title.trim();if(!v.title)return alert('নাম লিখুন');v.person=people()[patient];if(k==='Members'){v.name=v.title;if(people().includes(v.name))return alert('অন্য নাম দিন')}if(k==='Expenses')v.amount=Number(v.amount);data[k].push(v);save(k);go(page)}
+function entries(k){return list(data[k],(a,i)=>`<article class="row"><div><small>${esc(a.person)} ${esc(a.date)} ${esc(a.time)}</small><h3>${esc(a.name||a.title)}</h3>${esc(a.relation||a.note)} ${a.amount?money(a.amount):''}</div>${remove(k,i)}</article>`)}
+function family(){return '<h2>আমার পরিবার</h2><p>সম্মতি নিয়ে নমুনা প্রোফাইল তৈরি করুন। প্রোফাইল মুছলেও আলাদা রেকর্ড থেকে যাবে।</p><div class="grid"><div>'+editor('Members','ডাকনাম','<label>সম্পর্ক<input name="relation" required maxlength="24"></label>')+entries('Members')+'</div><div><h3>দৈনিক রিমাইন্ডার</h3><p>এই পেজ খোলা থাকলে নির্ধারিত সময়ে বার্তা দেখাবে।</p>'+editor('Reminders','ওষুধ বা কাজের নাম','<label>সময়<input type="time" name="time" required></label>')+entries('Reminders')+'</div></div>'+link('records')+' '+link('expenses')}
+function clock(){let t=new Date().toTimeString().slice(0,5),due=Reminders.filter(r=>r.time===t);$('#notice').textContent=due.map(r=>r.person+' · '+r.title+' এর সময় হয়েছে').join(' / ')}
+setInterval(clock,15000)
+function places(){return '<h2>চট্টগ্রাম · এলাকা অনুযায়ী খুঁজুন</h2><label>এলাকা<select onchange="area=this.value;go(\'places\',false)">'+['সব এলাকা',...areas].map(a=>'<option '+(a===area?'selected':'')+'>'+a+'</option>').join('')+'</select></label>'+hospitals.map((h,i)=>area==='সব এলাকা'||areas[i]===area?`<article><b>${areas[i]}</b><h3>${h.name}</h3><p>${h.type} · ${h.area}</p><p>${labName(i)}</p>${link('lab','টেস্টের দাম দেখুন')}</article>`:'').join('')}
+let area='সব এলাকা'
+const pages={home,lab,places,family,book:booking,orders,docs:()=>'<h2>চিকিৎসক খুঁজুন</h2><input aria-label="চিকিৎসক খুঁজুন" placeholder="নাম বা বিশেষত্ব, যেমন শিশু" oninput="search(this.value)"><div id="results" class="grid">'+doctors.map(card).join('')+'</div>',more:()=>'<h2>আমার সেবা</h2><div class="tiles">'+['docs','places','records','expenses'].map(k=>link(k)).join('')+'</div>',records:()=>'<h2>চিকিৎসার রেকর্ড</h2>'+editor('Records','শিরোনাম','<label>তারিখ<input type="date" name="date"></label><label>নোট<input name="note" maxlength="200"></label>')+entries('Records'),expenses:()=>'<h2>মোট খরচ · '+money(Expenses.reduce((s,e)=>s+Number(e.amount),0))+'</h2>'+editor('Expenses','খরচের বিবরণ','<label>টাকা<input type="number" name="amount" required min="1" max="99999999"></label>')+entries('Expenses')}
+function go(k,top=true){page=k;$('#app').innerHTML=pages[k]();$('nav').innerHTML=['home','lab','family','orders','more'].map(v=>btn(icon(v)+labels[v],"go('"+v+"')",v===k?'active':'')).join('');if(top)window.scrollTo(0,0)}
+go('home')
+</script></html>
